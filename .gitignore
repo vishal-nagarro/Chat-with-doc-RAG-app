@@ -1,0 +1,33 @@
+# Environment variables (contains API keys)
+.env
+
+# Python cache and bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Database files (if using local storage)
+*.db
+*.sqlite
+
+# Model cache (sentence transformers)
+.cache/
+models/
+
+# Temporary files
+*.tmp
+*.temp
